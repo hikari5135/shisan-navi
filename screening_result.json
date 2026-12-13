@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 11:11",
+  "updated": "2026-12-13 09:18",
   "total_stocks_scanned": 1561,
   "strategies": {
     "dividend": {
@@ -7709,7 +7709,7 @@
           "operating_margin": 7.21,
           "revenue_growth": 5.7,
           "current_ratio": 2.87,
-          "market_cap": 1082498547712,
+          "market_cap": 1082704199680,
           "beta": 0.13,
           "risk_level": {
             "level": "中",
@@ -9127,7 +9127,7 @@
           "operating_margin": 4.52,
           "revenue_growth": 20.6,
           "current_ratio": 2.91,
-          "market_cap": 43413716992,
+          "market_cap": 43161518080,
           "beta": 0.43,
           "risk_level": {
             "level": "中",
@@ -9703,7 +9703,7 @@
           "operating_margin": 0.48,
           "revenue_growth": 2.1,
           "current_ratio": 1.06,
-          "market_cap": 68723662848,
+          "market_cap": 68152180736,
           "beta": 0.31,
           "risk_level": {
             "level": "中",
@@ -10738,7 +10738,7 @@
           "operating_margin": 5.48,
           "revenue_growth": 21.1,
           "current_ratio": 2.02,
-          "market_cap": 148575387648,
+          "market_cap": 148574076928,
           "beta": 0.59,
           "risk_level": {
             "level": "中",
@@ -14840,7 +14840,7 @@
           "operating_margin": 2.36,
           "revenue_growth": 18.6,
           "current_ratio": 1.92,
-          "market_cap": 318573936640,
+          "market_cap": 317419192320,
           "beta": 0.52,
           "risk_level": {
             "level": "中",
@@ -18011,6 +18011,71 @@
           }
         },
         {
+          "ticker": "3443.T",
+          "name": "KAWADA TECHNOLOGIES INC",
+          "sector": "Industrials",
+          "industry": "Engineering & Construction",
+          "price": 1471.0,
+          "pbr": 0.74,
+          "roe": 11.14,
+          "dividend_yield": 3.67,
+          "equity_ratio": 83.8,
+          "operating_margin": 9.3,
+          "revenue_growth": 3.2,
+          "current_ratio": 1.84,
+          "market_cap": 73998131200,
+          "beta": 0.33,
+          "risk_level": {
+            "level": "中",
+            "color": "yellow",
+            "reasons": [
+              "【業種特性】建設業の特性として、資材価格や工期の影響を受けやすい業種です"
+            ]
+          },
+          "score": 53.7,
+          "score_breakdown": [
+            {
+              "label": "割安度（PBR）",
+              "score": 30.6,
+              "max": 34
+            },
+            {
+              "label": "稼ぐ力（ROE）",
+              "score": 7.4,
+              "max": 33
+            },
+            {
+              "label": "配当利回り",
+              "score": 15.7,
+              "max": 33
+            }
+          ],
+          "sector_display": "建設業",
+          "nisa_fit": {
+            "level": "要検討",
+            "stars": 2,
+            "reasons": [
+              "配当が安定的",
+              "財務が健全（自己資本比率83.8%）",
+              "極端な割高ではない",
+              "収益性が安定",
+              "企業評価スコアは他の該当銘柄と比較して相対的に低い水準です"
+            ]
+          },
+          "detailed_comment": "自己資本比率83.8%と財務基盤が非常に安定しています。ROE11.14%と収益力は合格水準です。配当利回り3.67%と安定した配当が続いています。",
+          "sector_rank": {
+            "percentile_margin": 67.6,
+            "percentile_roe": 45.6,
+            "sector_count": 68,
+            "label_margin": "業種内で平均的",
+            "label_roe": "業種内で平均的",
+            "rank_margin": 23,
+            "rank_margin_total": 68,
+            "rank_roe": 38,
+            "rank_roe_total": 68
+          }
+        },
+        {
           "ticker": "3946.T",
           "name": "TOMOKU CO LTD",
           "sector": "Consumer Cyclical",
@@ -18269,71 +18334,6 @@
             "rank_margin_total": 363,
             "rank_roe": 238,
             "rank_roe_total": 361
-          }
-        },
-        {
-          "ticker": "3443.T",
-          "name": "KAWADA TECHNOLOGIES INC",
-          "sector": "Industrials",
-          "industry": "Engineering & Construction",
-          "price": 1471.0,
-          "pbr": 0.75,
-          "roe": 11.14,
-          "dividend_yield": 3.67,
-          "equity_ratio": 83.8,
-          "operating_margin": 9.3,
-          "revenue_growth": 3.2,
-          "current_ratio": 1.84,
-          "market_cap": 73998131200,
-          "beta": 0.33,
-          "risk_level": {
-            "level": "中",
-            "color": "yellow",
-            "reasons": [
-              "【業種特性】建設業の特性として、資材価格や工期の影響を受けやすい業種です"
-            ]
-          },
-          "score": 53.5,
-          "score_breakdown": [
-            {
-              "label": "割安度（PBR）",
-              "score": 30.4,
-              "max": 34
-            },
-            {
-              "label": "稼ぐ力（ROE）",
-              "score": 7.4,
-              "max": 33
-            },
-            {
-              "label": "配当利回り",
-              "score": 15.7,
-              "max": 33
-            }
-          ],
-          "sector_display": "建設業",
-          "nisa_fit": {
-            "level": "要検討",
-            "stars": 2,
-            "reasons": [
-              "配当が安定的",
-              "財務が健全（自己資本比率83.8%）",
-              "極端な割高ではない",
-              "収益性が安定",
-              "企業評価スコアは他の該当銘柄と比較して相対的に低い水準です"
-            ]
-          },
-          "detailed_comment": "自己資本比率83.8%と財務基盤が非常に安定しています。ROE11.14%と収益力は合格水準です。配当利回り3.67%と安定した配当が続いています。",
-          "sector_rank": {
-            "percentile_margin": 67.6,
-            "percentile_roe": 45.6,
-            "sector_count": 68,
-            "label_margin": "業種内で平均的",
-            "label_roe": "業種内で平均的",
-            "rank_margin": 23,
-            "rank_margin_total": 68,
-            "rank_roe": 38,
-            "rank_roe_total": 68
           }
         },
         {
@@ -20496,7 +20496,7 @@
           "operating_margin": 4.8,
           "revenue_growth": -9.4,
           "current_ratio": 2.76,
-          "market_cap": 50906271744,
+          "market_cap": 50909872128,
           "beta": 0.42,
           "risk_level": {
             "level": "中",
@@ -23283,7 +23283,7 @@
           "operating_margin": 20.22,
           "revenue_growth": 55.1,
           "current_ratio": 2.9,
-          "market_cap": 38012686336,
+          "market_cap": 37734100992,
           "beta": 1.43,
           "risk_level": {
             "level": "高",
@@ -25500,7 +25500,7 @@
           "operating_margin": 10.16,
           "revenue_growth": 3.6,
           "current_ratio": 2.49,
-          "market_cap": 208055189504,
+          "market_cap": 207769370624,
           "beta": 0.07,
           "risk_level": {
             "level": "中",
@@ -27704,7 +27704,7 @@
           "operating_margin": 19.81,
           "revenue_growth": 16.0,
           "current_ratio": 2.05,
-          "market_cap": 68181921792,
+          "market_cap": 68197761024,
           "beta": 0.36,
           "risk_level": {
             "level": "高",
@@ -29521,7 +29521,7 @@
           "operating_margin": 9.1,
           "revenue_growth": 20.3,
           "current_ratio": 2.1,
-          "market_cap": 751653748736,
+          "market_cap": 745637019648,
           "beta": 0.47,
           "risk_level": {
             "level": "中",
@@ -30364,7 +30364,7 @@
           "operating_margin": 4.71,
           "revenue_growth": 12.0,
           "current_ratio": 1.8,
-          "market_cap": 120124809216,
+          "market_cap": 118278619136,
           "beta": 0.21,
           "risk_level": {
             "level": "中",
@@ -32957,7 +32957,7 @@
           "operating_margin": 3.07,
           "revenue_growth": 8.2,
           "current_ratio": 1.4,
-          "market_cap": 60272705536,
+          "market_cap": 60076482560,
           "beta": 0.52,
           "risk_level": {
             "level": "低",
@@ -33670,7 +33670,7 @@
           "operating_margin": 5.73,
           "revenue_growth": 24.5,
           "current_ratio": 1.39,
-          "market_cap": 2279218085888,
+          "market_cap": 2268949643264,
           "beta": 0.67,
           "risk_level": {
             "level": "中",
@@ -39039,7 +39039,7 @@
           "operating_margin": 12.7,
           "revenue_growth": 21.6,
           "current_ratio": 2.04,
-          "market_cap": 392331001856,
+          "market_cap": 389730107392,
           "beta": 0.27,
           "risk_level": {
             "level": "中",
@@ -39233,7 +39233,7 @@
           "operating_margin": 4.2,
           "revenue_growth": -9.4,
           "current_ratio": 2.22,
-          "market_cap": 32996790272,
+          "market_cap": 32916770816,
           "beta": 0.17,
           "risk_level": {
             "level": "中",
@@ -42595,7 +42595,7 @@
           "operating_margin": 44.07,
           "revenue_growth": 17.5,
           "current_ratio": null,
-          "market_cap": 1671560560640,
+          "market_cap": 1671560036352,
           "beta": 0.23,
           "risk_level": {
             "level": "中",
@@ -42906,6 +42906,72 @@
           }
         },
         {
+          "ticker": "3657.T",
+          "name": "POLE TO WIN HOLDINGS INC",
+          "sector": "Technology",
+          "industry": "Information Technology Services",
+          "price": 332.0,
+          "pbr": 1.39,
+          "roe": -24.29,
+          "dividend_yield": 4.82,
+          "equity_ratio": 52.9,
+          "operating_margin": 2.5,
+          "revenue_growth": -1.2,
+          "current_ratio": 1.23,
+          "market_cap": 11739601920,
+          "beta": null,
+          "risk_level": {
+            "level": "高",
+            "color": "red",
+            "reasons": [
+              "⚠️ 直近の自己資本利益率（ROE）がマイナスです（収益性に懸念）",
+              "【業種特性】技術革新の速さや競争環境の変化が大きい業種です"
+            ]
+          },
+          "score": 41.4,
+          "score_breakdown": [
+            {
+              "label": "割安度（PBR）",
+              "score": 14.8,
+              "max": 34
+            },
+            {
+              "label": "稼ぐ力（ROE）",
+              "score": 0,
+              "max": 33
+            },
+            {
+              "label": "配当利回り",
+              "score": 26.6,
+              "max": 33
+            }
+          ],
+          "sector_display": "Technology",
+          "nisa_fit": {
+            "level": "要検討",
+            "stars": 2,
+            "reasons": [
+              "配当が安定的",
+              "財務が健全（自己資本比率52.9%）",
+              "極端な割高ではない",
+              "⚠️ 直近の自己資本利益率（ROE）がマイナスです",
+              "⚠️ リスク評価が「高」のため、星評価を調整しています"
+            ]
+          },
+          "detailed_comment": "自己資本比率52.9%と財務が安定しています。ROEはマイナス（-24.29%）で、直近は赤字決算となっています。配当利回り4.82%と高水準の配当が特徴です。",
+          "sector_rank": {
+            "percentile_margin": 7.0,
+            "percentile_roe": 1.3,
+            "sector_count": 228,
+            "label_margin": "業種内では控えめ",
+            "label_roe": "業種内では控えめ",
+            "rank_margin": 213,
+            "rank_margin_total": 228,
+            "rank_roe": 223,
+            "rank_roe_total": 225
+          }
+        },
+        {
           "ticker": "5074.T",
           "name": "TESS HOLDINGS CO LTD",
           "sector": "Utilities",
@@ -43163,72 +43229,6 @@
             "rank_margin_total": 123,
             "rank_roe": 88,
             "rank_roe_total": 119
-          }
-        },
-        {
-          "ticker": "3657.T",
-          "name": "POLE TO WIN HOLDINGS INC",
-          "sector": "Technology",
-          "industry": "Information Technology Services",
-          "price": 332.0,
-          "pbr": 1.4,
-          "roe": -24.29,
-          "dividend_yield": 4.82,
-          "equity_ratio": 52.9,
-          "operating_margin": 2.5,
-          "revenue_growth": -1.2,
-          "current_ratio": 1.23,
-          "market_cap": 11739601920,
-          "beta": null,
-          "risk_level": {
-            "level": "高",
-            "color": "red",
-            "reasons": [
-              "⚠️ 直近の自己資本利益率（ROE）がマイナスです（収益性に懸念）",
-              "【業種特性】技術革新の速さや競争環境の変化が大きい業種です"
-            ]
-          },
-          "score": 41.2,
-          "score_breakdown": [
-            {
-              "label": "割安度（PBR）",
-              "score": 14.6,
-              "max": 34
-            },
-            {
-              "label": "稼ぐ力（ROE）",
-              "score": 0,
-              "max": 33
-            },
-            {
-              "label": "配当利回り",
-              "score": 26.6,
-              "max": 33
-            }
-          ],
-          "sector_display": "Technology",
-          "nisa_fit": {
-            "level": "要検討",
-            "stars": 2,
-            "reasons": [
-              "配当が安定的",
-              "財務が健全（自己資本比率52.9%）",
-              "極端な割高ではない",
-              "⚠️ 直近の自己資本利益率（ROE）がマイナスです",
-              "⚠️ リスク評価が「高」のため、星評価を調整しています"
-            ]
-          },
-          "detailed_comment": "自己資本比率52.9%と財務が安定しています。ROEはマイナス（-24.29%）で、直近は赤字決算となっています。配当利回り4.82%と高水準の配当が特徴です。",
-          "sector_rank": {
-            "percentile_margin": 7.0,
-            "percentile_roe": 1.3,
-            "sector_count": 228,
-            "label_margin": "業種内では控えめ",
-            "label_roe": "業種内では控えめ",
-            "rank_margin": 213,
-            "rank_margin_total": 228,
-            "rank_roe": 223,
-            "rank_roe_total": 225
           }
         },
         {
@@ -45317,7 +45317,7 @@
           "operating_margin": 7.46,
           "revenue_growth": 8.6,
           "current_ratio": 1.19,
-          "market_cap": 39491804856320,
+          "market_cap": 39481197461504,
           "beta": 0.34,
           "risk_level": {
             "level": "中",
@@ -46223,7 +46223,7 @@
           "operating_margin": 6.66,
           "revenue_growth": -6.7,
           "current_ratio": 2.56,
-          "market_cap": 82579054592,
+          "market_cap": 82578890752,
           "beta": 0.14,
           "risk_level": {
             "level": "中",
@@ -46932,7 +46932,7 @@
           "operating_margin": 31.24,
           "revenue_growth": 22.9,
           "current_ratio": null,
-          "market_cap": 4461393084416,
+          "market_cap": 4440718835712,
           "beta": 0.35,
           "risk_level": {
             "level": "中",
@@ -48867,7 +48867,7 @@
           "operating_margin": 8.58,
           "revenue_growth": 35.2,
           "current_ratio": 2.67,
-          "market_cap": 68340617216,
+          "market_cap": 66587799552,
           "beta": 0.91,
           "risk_level": {
             "level": "中",
@@ -49321,7 +49321,7 @@
           "operating_margin": 4.68,
           "revenue_growth": 8.4,
           "current_ratio": 1.53,
-          "market_cap": 140448759808,
+          "market_cap": 140182863872,
           "beta": 0.1,
           "risk_level": {
             "level": "中",
@@ -51374,7 +51374,7 @@
           "operating_margin": 9.74,
           "revenue_growth": -5.5,
           "current_ratio": 1.01,
-          "market_cap": 424263450624,
+          "market_cap": 424382758912,
           "beta": -0.04,
           "risk_level": {
             "level": "中",
@@ -52597,7 +52597,7 @@
           "operating_margin": 1.89,
           "revenue_growth": 10.2,
           "current_ratio": 1.13,
-          "market_cap": 122213277696,
+          "market_cap": 122213195776,
           "beta": 0.59,
           "risk_level": {
             "level": "中",
@@ -54584,7 +54584,7 @@
           "operating_margin": 6.73,
           "revenue_growth": 8.9,
           "current_ratio": 1.31,
-          "market_cap": 148605304832,
+          "market_cap": 148174258176,
           "beta": 0.6,
           "risk_level": {
             "level": "中",
@@ -57167,7 +57167,7 @@
           "operating_margin": 5.03,
           "revenue_growth": -0.3,
           "current_ratio": 0.85,
-          "market_cap": 303184773120,
+          "market_cap": 303183986688,
           "beta": -0.02,
           "risk_level": {
             "level": "低",
@@ -57874,7 +57874,7 @@
           "operating_margin": 4.62,
           "revenue_growth": -0.3,
           "current_ratio": 2.0,
-          "market_cap": 975340175360,
+          "market_cap": 975335784448,
           "beta": 0.29,
           "risk_level": {
             "level": "中",
@@ -58261,7 +58261,7 @@
           "operating_margin": 12.95,
           "revenue_growth": 3.8,
           "current_ratio": 0.54,
-          "market_cap": 599846027264,
+          "market_cap": 597550563328,
           "beta": 0.2,
           "risk_level": {
             "level": "中",
@@ -61165,7 +61165,7 @@
           "operating_margin": 10.86,
           "revenue_growth": 7.5,
           "current_ratio": 0.82,
-          "market_cap": 401754587136,
+          "market_cap": 401194516480,
           "beta": -0.08,
           "risk_level": {
             "level": "中",
@@ -61814,7 +61814,7 @@
           "operating_margin": 9.72,
           "revenue_growth": 15.1,
           "current_ratio": 3.88,
-          "market_cap": 123535613952,
+          "market_cap": 123261083648,
           "beta": 0.05,
           "risk_level": {
             "level": "中",
@@ -62458,7 +62458,7 @@
           "operating_margin": 8.04,
           "revenue_growth": 8.8,
           "current_ratio": 3.14,
-          "market_cap": 180712816640,
+          "market_cap": 178238275584,
           "beta": 0.48,
           "risk_level": {
             "level": "中",
@@ -63233,7 +63233,7 @@
           "operating_margin": 3.46,
           "revenue_growth": 14.9,
           "current_ratio": 1.56,
-          "market_cap": 12818644467712,
+          "market_cap": 12778222911488,
           "beta": 0.47,
           "risk_level": {
             "level": "中",
@@ -63813,7 +63813,7 @@
           "operating_margin": 2.18,
           "revenue_growth": 5.3,
           "current_ratio": 1.86,
-          "market_cap": 94546419712,
+          "market_cap": 94545698816,
           "beta": 0.2,
           "risk_level": {
             "level": "低",
@@ -64645,7 +64645,7 @@
           "operating_margin": 15.8,
           "revenue_growth": 19.0,
           "current_ratio": 5.28,
-          "market_cap": 304949788672,
+          "market_cap": 296814641152,
           "beta": 0.53,
           "risk_level": {
             "level": "中",
@@ -64902,7 +64902,7 @@
           "operating_margin": 8.12,
           "revenue_growth": 9.3,
           "current_ratio": 1.48,
-          "market_cap": 15009656832,
+          "market_cap": 14795526144,
           "beta": 0.68,
           "risk_level": {
             "level": "中",
@@ -65477,7 +65477,7 @@
           "operating_margin": 1.35,
           "revenue_growth": 2.9,
           "current_ratio": 1.08,
-          "market_cap": 663631626240,
+          "market_cap": 661758148608,
           "beta": -0.02,
           "risk_level": {
             "level": "中",
@@ -65670,7 +65670,7 @@
           "operating_margin": 46.22,
           "revenue_growth": 21.0,
           "current_ratio": null,
-          "market_cap": 34390497296384,
+          "market_cap": 34390484713472,
           "beta": 0.38,
           "risk_level": {
             "level": "中",
@@ -67785,7 +67785,7 @@
           "operating_margin": 7.42,
           "revenue_growth": 4.4,
           "current_ratio": 2.21,
-          "market_cap": 521908322304,
+          "market_cap": 520960704512,
           "beta": 0.3,
           "risk_level": {
             "level": "中",
@@ -68426,7 +68426,7 @@
           "operating_margin": 39.05,
           "revenue_growth": 14.6,
           "current_ratio": 7.93,
-          "market_cap": 19253415936,
+          "market_cap": 19117416448,
           "beta": 0.65,
           "risk_level": {
             "level": "中",
@@ -71570,7 +71570,7 @@
           "operating_margin": 15.87,
           "revenue_growth": 11.7,
           "current_ratio": 3.04,
-          "market_cap": 792010489856,
+          "market_cap": 779463426048,
           "beta": 0.44,
           "risk_level": {
             "level": "中",
@@ -75301,7 +75301,7 @@
           "operating_margin": 20.39,
           "revenue_growth": -15.7,
           "current_ratio": 2.64,
-          "market_cap": 218308722688,
+          "market_cap": 218308100096,
           "beta": 0.25,
           "risk_level": {
             "level": "中",
@@ -77033,7 +77033,7 @@
           "operating_margin": 6.09,
           "revenue_growth": 4.3,
           "current_ratio": 2.96,
-          "market_cap": 406353608704,
+          "market_cap": 398867857408,
           "beta": -0.1,
           "risk_level": {
             "level": "中",
@@ -78688,7 +78688,7 @@
           "operating_margin": 17.51,
           "revenue_growth": 7.2,
           "current_ratio": 3.41,
-          "market_cap": 2354995527680,
+          "market_cap": 2343706820608,
           "beta": 0.43,
           "risk_level": {
             "level": "中",
@@ -80474,7 +80474,7 @@
           "operating_margin": 7.4,
           "revenue_growth": 3.0,
           "current_ratio": 2.7,
-          "market_cap": 652043616256,
+          "market_cap": 652042829824,
           "beta": 0.04,
           "risk_level": {
             "level": "低",
@@ -80544,7 +80544,7 @@
           "operating_margin": 34.4,
           "revenue_growth": 11.2,
           "current_ratio": 4.68,
-          "market_cap": 8166438862848,
+          "market_cap": 8138442932224,
           "beta": 0.65,
           "risk_level": {
             "level": "中",
@@ -85544,7 +85544,7 @@
           "operating_margin": 20.22,
           "revenue_growth": 55.1,
           "current_ratio": 2.9,
-          "market_cap": 38012686336,
+          "market_cap": 37734100992,
           "beta": 1.43,
           "risk_level": {
             "level": "高",
@@ -87190,7 +87190,7 @@
           "operating_margin": 12.7,
           "revenue_growth": 21.6,
           "current_ratio": 2.04,
-          "market_cap": 392331001856,
+          "market_cap": 389730107392,
           "beta": 0.27,
           "risk_level": {
             "level": "中",
@@ -89434,7 +89434,7 @@
           "operating_margin": 15.87,
           "revenue_growth": 11.7,
           "current_ratio": 3.04,
-          "market_cap": 792010489856,
+          "market_cap": 779463426048,
           "beta": 0.44,
           "risk_level": {
             "level": "中",
@@ -90868,7 +90868,7 @@
           "operating_margin": 20.39,
           "revenue_growth": -15.7,
           "current_ratio": 2.64,
-          "market_cap": 218308722688,
+          "market_cap": 218308100096,
           "beta": 0.25,
           "risk_level": {
             "level": "中",
@@ -96340,7 +96340,7 @@
           "operating_margin": 39.05,
           "revenue_growth": 14.6,
           "current_ratio": 7.93,
-          "market_cap": 19253415936,
+          "market_cap": 19117416448,
           "beta": 0.65,
           "risk_level": {
             "level": "中",
@@ -97856,7 +97856,7 @@
           "operating_margin": 7.21,
           "revenue_growth": 5.7,
           "current_ratio": 2.87,
-          "market_cap": 1082498547712,
+          "market_cap": 1082704199680,
           "beta": 0.13,
           "risk_level": {
             "level": "中",
@@ -99041,7 +99041,7 @@
           "operating_margin": 66.6,
           "revenue_growth": 14.9,
           "current_ratio": 6.42,
-          "market_cap": 2847255822336,
+          "market_cap": 2841234112512,
           "beta": 0.46,
           "risk_level": {
             "level": "中",
@@ -105716,7 +105716,7 @@
           "operating_margin": 19.81,
           "revenue_growth": 16.0,
           "current_ratio": 2.05,
-          "market_cap": 68181921792,
+          "market_cap": 68197761024,
           "beta": 0.36,
           "risk_level": {
             "level": "高",
@@ -107247,7 +107247,7 @@
           "operating_margin": 12.94,
           "revenue_growth": 6.0,
           "current_ratio": 2.47,
-          "market_cap": 3018555654144,
+          "market_cap": 3005941809152,
           "beta": 0.03,
           "risk_level": {
             "level": "中",
@@ -107316,7 +107316,7 @@
           "operating_margin": 14.94,
           "revenue_growth": 24.3,
           "current_ratio": 2.55,
-          "market_cap": 1646674575360,
+          "market_cap": 1635960619008,
           "beta": 1.08,
           "risk_level": {
             "level": "中",
@@ -110161,7 +110161,7 @@
           "operating_margin": 8.58,
           "revenue_growth": 35.2,
           "current_ratio": 2.67,
-          "market_cap": 68340617216,
+          "market_cap": 66587799552,
           "beta": 0.91,
           "risk_level": {
             "level": "中",
@@ -113909,7 +113909,7 @@
           "operating_margin": 10.16,
           "revenue_growth": 3.6,
           "current_ratio": 2.49,
-          "market_cap": 208055189504,
+          "market_cap": 207769370624,
           "beta": 0.07,
           "risk_level": {
             "level": "中",
@@ -114325,7 +114325,7 @@
           "operating_margin": 7.42,
           "revenue_growth": 4.4,
           "current_ratio": 2.21,
-          "market_cap": 521908322304,
+          "market_cap": 520960704512,
           "beta": 0.3,
           "risk_level": {
             "level": "中",
@@ -116550,7 +116550,7 @@
           "operating_margin": 7.4,
           "revenue_growth": 3.0,
           "current_ratio": 2.7,
-          "market_cap": 652043616256,
+          "market_cap": 652042829824,
           "beta": 0.04,
           "risk_level": {
             "level": "低",
@@ -116758,7 +116758,7 @@
           "operating_margin": 8.04,
           "revenue_growth": 8.8,
           "current_ratio": 3.14,
-          "market_cap": 180712816640,
+          "market_cap": 178238275584,
           "beta": 0.48,
           "risk_level": {
             "level": "中",
@@ -118850,7 +118850,7 @@
           "operating_margin": 10.0,
           "revenue_growth": null,
           "current_ratio": 1.27,
-          "market_cap": 10141598482432,
+          "market_cap": 10142301028352,
           "beta": 0.42,
           "risk_level": {
             "level": "中",
@@ -120165,7 +120165,7 @@
           "sector": "Industrials",
           "industry": "Engineering & Construction",
           "price": 1471.0,
-          "pbr": 0.75,
+          "pbr": 0.74,
           "roe": 11.14,
           "dividend_yield": 3.67,
           "equity_ratio": 83.8,
@@ -123172,7 +123172,7 @@
           "operating_margin": 11.91,
           "revenue_growth": 14.8,
           "current_ratio": 1.13,
-          "market_cap": 23529324019712,
+          "market_cap": 23487169167360,
           "beta": 0.57,
           "risk_level": {
             "level": "中",
@@ -123727,7 +123727,7 @@
           "operating_margin": 9.1,
           "revenue_growth": 20.3,
           "current_ratio": 2.1,
-          "market_cap": 751653748736,
+          "market_cap": 745637019648,
           "beta": 0.47,
           "risk_level": {
             "level": "中",
@@ -126289,7 +126289,7 @@
           "operating_margin": 15.8,
           "revenue_growth": 19.0,
           "current_ratio": 5.28,
-          "market_cap": 304949788672,
+          "market_cap": 296814641152,
           "beta": 0.53,
           "risk_level": {
             "level": "中",
@@ -129347,7 +129347,7 @@
           "operating_margin": 4.71,
           "revenue_growth": 12.0,
           "current_ratio": 1.8,
-          "market_cap": 120124809216,
+          "market_cap": 118278619136,
           "beta": 0.21,
           "risk_level": {
             "level": "中",
@@ -130382,7 +130382,7 @@
           "operating_margin": 5.03,
           "revenue_growth": -0.3,
           "current_ratio": 0.85,
-          "market_cap": 303184773120,
+          "market_cap": 303183986688,
           "beta": -0.02,
           "risk_level": {
             "level": "低",
@@ -132468,7 +132468,7 @@
           "operating_margin": 17.51,
           "revenue_growth": 7.2,
           "current_ratio": 3.41,
-          "market_cap": 2354995527680,
+          "market_cap": 2343706820608,
           "beta": 0.43,
           "risk_level": {
             "level": "中",
@@ -132604,7 +132604,7 @@
           "operating_margin": 19.05,
           "revenue_growth": -0.5,
           "current_ratio": 6.54,
-          "market_cap": 30550802432,
+          "market_cap": 30393395200,
           "beta": 0.33,
           "risk_level": {
             "level": "低",
@@ -134269,7 +134269,7 @@
           "operating_margin": 3.07,
           "revenue_growth": 8.2,
           "current_ratio": 1.4,
-          "market_cap": 60272705536,
+          "market_cap": 60076482560,
           "beta": 0.52,
           "risk_level": {
             "level": "低",
@@ -134339,7 +134339,7 @@
           "operating_margin": 31.24,
           "revenue_growth": 22.9,
           "current_ratio": null,
-          "market_cap": 4461393084416,
+          "market_cap": 4440718835712,
           "beta": 0.35,
           "risk_level": {
             "level": "中",
@@ -136487,7 +136487,7 @@
           "operating_margin": 3.46,
           "revenue_growth": 14.9,
           "current_ratio": 1.56,
-          "market_cap": 12818644467712,
+          "market_cap": 12778222911488,
           "beta": 0.47,
           "risk_level": {
             "level": "中",
@@ -137115,7 +137115,7 @@
           "operating_margin": 5.48,
           "revenue_growth": 21.1,
           "current_ratio": 2.02,
-          "market_cap": 148575387648,
+          "market_cap": 148574076928,
           "beta": 0.59,
           "risk_level": {
             "level": "中",
@@ -138357,7 +138357,7 @@
           "operating_margin": 46.22,
           "revenue_growth": 21.0,
           "current_ratio": null,
-          "market_cap": 34390497296384,
+          "market_cap": 34390484713472,
           "beta": 0.38,
           "risk_level": {
             "level": "中",
@@ -139816,7 +139816,7 @@
           "operating_margin": 44.07,
           "revenue_growth": 17.5,
           "current_ratio": null,
-          "market_cap": 1671560560640,
+          "market_cap": 1671560036352,
           "beta": 0.23,
           "risk_level": {
             "level": "中",
@@ -141204,7 +141204,7 @@
           "operating_margin": 2.18,
           "revenue_growth": 5.3,
           "current_ratio": 1.86,
-          "market_cap": 94546419712,
+          "market_cap": 94545698816,
           "beta": 0.2,
           "risk_level": {
             "level": "低",
@@ -141482,7 +141482,7 @@
           "operating_margin": 2.36,
           "revenue_growth": 18.6,
           "current_ratio": 1.92,
-          "market_cap": 318573936640,
+          "market_cap": 317419192320,
           "beta": 0.52,
           "risk_level": {
             "level": "中",
@@ -143083,7 +143083,7 @@
           "operating_margin": 4.83,
           "revenue_growth": 13.8,
           "current_ratio": 1.26,
-          "market_cap": 498191335424,
+          "market_cap": 497321050112,
           "beta": -0.01,
           "risk_level": {
             "level": "中",
@@ -144270,7 +144270,7 @@
           "operating_margin": 5.73,
           "revenue_growth": 24.5,
           "current_ratio": 1.39,
-          "market_cap": 2279218085888,
+          "market_cap": 2268949643264,
           "beta": 0.67,
           "risk_level": {
             "level": "中",
@@ -145938,7 +145938,7 @@
           "operating_margin": 7.46,
           "revenue_growth": 8.6,
           "current_ratio": 1.19,
-          "market_cap": 39491804856320,
+          "market_cap": 39481197461504,
           "beta": 0.34,
           "risk_level": {
             "level": "中",
@@ -146563,7 +146563,7 @@
           "operating_margin": 9.74,
           "revenue_growth": -5.5,
           "current_ratio": 1.01,
-          "market_cap": 424263450624,
+          "market_cap": 424382758912,
           "beta": -0.04,
           "risk_level": {
             "level": "中",
@@ -147122,7 +147122,7 @@
           "operating_margin": 12.95,
           "revenue_growth": 3.8,
           "current_ratio": 0.54,
-          "market_cap": 599846027264,
+          "market_cap": 597550563328,
           "beta": 0.2,
           "risk_level": {
             "level": "中",
@@ -147818,7 +147818,7 @@
           "operating_margin": 10.86,
           "revenue_growth": 7.5,
           "current_ratio": 0.82,
-          "market_cap": 401754587136,
+          "market_cap": 401194516480,
           "beta": -0.08,
           "risk_level": {
             "level": "中",
@@ -148663,7 +148663,7 @@
           "operating_margin": 20.22,
           "revenue_growth": 55.1,
           "current_ratio": 2.9,
-          "market_cap": 38012686336,
+          "market_cap": 37734100992,
           "beta": 1.43,
           "risk_level": {
             "level": "高",
@@ -151486,7 +151486,7 @@
           "operating_margin": 12.7,
           "revenue_growth": 21.6,
           "current_ratio": 2.04,
-          "market_cap": 392331001856,
+          "market_cap": 389730107392,
           "beta": 0.27,
           "risk_level": {
             "level": "中",
@@ -154310,7 +154310,7 @@
           "operating_margin": 8.58,
           "revenue_growth": 35.2,
           "current_ratio": 2.67,
-          "market_cap": 68340617216,
+          "market_cap": 66587799552,
           "beta": 0.91,
           "risk_level": {
             "level": "中",
@@ -161394,7 +161394,7 @@
           "operating_margin": 4.52,
           "revenue_growth": 20.6,
           "current_ratio": 2.91,
-          "market_cap": 43413716992,
+          "market_cap": 43161518080,
           "beta": 0.43,
           "risk_level": {
             "level": "中",
@@ -161600,7 +161600,7 @@
           "operating_margin": 9.1,
           "revenue_growth": 20.3,
           "current_ratio": 2.1,
-          "market_cap": 751653748736,
+          "market_cap": 745637019648,
           "beta": 0.47,
           "risk_level": {
             "level": "中",
@@ -162696,7 +162696,7 @@
           "operating_margin": 34.4,
           "revenue_growth": 11.2,
           "current_ratio": 4.68,
-          "market_cap": 8166438862848,
+          "market_cap": 8138442932224,
           "beta": 0.65,
           "risk_level": {
             "level": "中",
@@ -167987,7 +167987,7 @@
           "operating_margin": 5.73,
           "revenue_growth": 24.5,
           "current_ratio": 1.39,
-          "market_cap": 2279218085888,
+          "market_cap": 2268949643264,
           "beta": 0.67,
           "risk_level": {
             "level": "中",
@@ -168617,7 +168617,7 @@
           "operating_margin": 5.48,
           "revenue_growth": 21.1,
           "current_ratio": 2.02,
-          "market_cap": 148575387648,
+          "market_cap": 148574076928,
           "beta": 0.59,
           "risk_level": {
             "level": "中",
@@ -170006,7 +170006,7 @@
           "operating_margin": 9.72,
           "revenue_growth": 15.1,
           "current_ratio": 3.88,
-          "market_cap": 123535613952,
+          "market_cap": 123261083648,
           "beta": 0.05,
           "risk_level": {
             "level": "中",
@@ -176066,7 +176066,7 @@
           "operating_margin": 4.71,
           "revenue_growth": 12.0,
           "current_ratio": 1.8,
-          "market_cap": 120124809216,
+          "market_cap": 118278619136,
           "beta": 0.21,
           "risk_level": {
             "level": "中",
@@ -176901,7 +176901,7 @@
           "operating_margin": 19.81,
           "revenue_growth": 16.0,
           "current_ratio": 2.05,
-          "market_cap": 68181921792,
+          "market_cap": 68197761024,
           "beta": 0.36,
           "risk_level": {
             "level": "高",
@@ -181982,7 +181982,7 @@
           "operating_margin": 3.46,
           "revenue_growth": 14.9,
           "current_ratio": 1.56,
-          "market_cap": 12818644467712,
+          "market_cap": 12778222911488,
           "beta": 0.47,
           "risk_level": {
             "level": "中",
@@ -182052,7 +182052,7 @@
           "operating_margin": 7.21,
           "revenue_growth": 5.7,
           "current_ratio": 2.87,
-          "market_cap": 1082498547712,
+          "market_cap": 1082704199680,
           "beta": 0.13,
           "risk_level": {
             "level": "中",
@@ -182542,7 +182542,7 @@
           "operating_margin": 2.36,
           "revenue_growth": 18.6,
           "current_ratio": 1.92,
-          "market_cap": 318573936640,
+          "market_cap": 317419192320,
           "beta": 0.52,
           "risk_level": {
             "level": "中",
@@ -187203,7 +187203,7 @@
           "operating_margin": 6.73,
           "revenue_growth": 8.9,
           "current_ratio": 1.31,
-          "market_cap": 148605304832,
+          "market_cap": 148174258176,
           "beta": 0.6,
           "risk_level": {
             "level": "中",
@@ -188939,7 +188939,7 @@
           "operating_margin": 14.94,
           "revenue_growth": 24.3,
           "current_ratio": 2.55,
-          "market_cap": 1646674575360,
+          "market_cap": 1635960619008,
           "beta": 1.08,
           "risk_level": {
             "level": "中",
@@ -189006,7 +189006,7 @@
           "operating_margin": 8.04,
           "revenue_growth": 8.8,
           "current_ratio": 3.14,
-          "market_cap": 180712816640,
+          "market_cap": 178238275584,
           "beta": 0.48,
           "risk_level": {
             "level": "中",
@@ -189565,7 +189565,7 @@
           "operating_margin": 15.8,
           "revenue_growth": 19.0,
           "current_ratio": 5.28,
-          "market_cap": 304949788672,
+          "market_cap": 296814641152,
           "beta": 0.53,
           "risk_level": {
             "level": "中",
@@ -191917,7 +191917,7 @@
           "operating_margin": 31.24,
           "revenue_growth": 22.9,
           "current_ratio": null,
-          "market_cap": 4461393084416,
+          "market_cap": 4440718835712,
           "beta": 0.35,
           "risk_level": {
             "level": "中",
@@ -195323,7 +195323,7 @@
           "operating_margin": 15.87,
           "revenue_growth": 11.7,
           "current_ratio": 3.04,
-          "market_cap": 792010489856,
+          "market_cap": 779463426048,
           "beta": 0.44,
           "risk_level": {
             "level": "中",
@@ -196427,7 +196427,7 @@
           "sector": "Industrials",
           "industry": "Engineering & Construction",
           "price": 1471.0,
-          "pbr": 0.75,
+          "pbr": 0.74,
           "roe": 11.14,
           "dividend_yield": 3.67,
           "equity_ratio": 83.8,
@@ -201013,7 +201013,7 @@
           "operating_margin": 10.16,
           "revenue_growth": 3.6,
           "current_ratio": 2.49,
-          "market_cap": 208055189504,
+          "market_cap": 207769370624,
           "beta": 0.07,
           "risk_level": {
             "level": "中",
@@ -201779,7 +201779,7 @@
           "operating_margin": 5.03,
           "revenue_growth": -0.3,
           "current_ratio": 0.85,
-          "market_cap": 303184773120,
+          "market_cap": 303183986688,
           "beta": -0.02,
           "risk_level": {
             "level": "低",
@@ -202128,7 +202128,7 @@
           "operating_margin": 3.07,
           "revenue_growth": 8.2,
           "current_ratio": 1.4,
-          "market_cap": 60272705536,
+          "market_cap": 60076482560,
           "beta": 0.52,
           "risk_level": {
             "level": "低",
@@ -203581,7 +203581,7 @@
           "operating_margin": 1.89,
           "revenue_growth": 10.2,
           "current_ratio": 1.13,
-          "market_cap": 122213277696,
+          "market_cap": 122213195776,
           "beta": 0.59,
           "risk_level": {
             "level": "中",
@@ -205879,7 +205879,7 @@
           "operating_margin": 1.35,
           "revenue_growth": 2.9,
           "current_ratio": 1.08,
-          "market_cap": 663631626240,
+          "market_cap": 661758148608,
           "beta": -0.02,
           "risk_level": {
             "level": "中",
@@ -206440,7 +206440,7 @@
           "operating_margin": 11.91,
           "revenue_growth": 14.8,
           "current_ratio": 1.13,
-          "market_cap": 23529324019712,
+          "market_cap": 23487169167360,
           "beta": 0.57,
           "risk_level": {
             "level": "中",
@@ -206508,7 +206508,7 @@
           "operating_margin": 0.48,
           "revenue_growth": 2.1,
           "current_ratio": 1.06,
-          "market_cap": 68723662848,
+          "market_cap": 68152180736,
           "beta": 0.31,
           "risk_level": {
             "level": "中",
@@ -207206,7 +207206,7 @@
           "operating_margin": 39.05,
           "revenue_growth": 14.6,
           "current_ratio": 7.93,
-          "market_cap": 19253415936,
+          "market_cap": 19117416448,
           "beta": 0.65,
           "risk_level": {
             "level": "中",
@@ -208531,7 +208531,7 @@
           "operating_margin": 7.42,
           "revenue_growth": 4.4,
           "current_ratio": 2.21,
-          "market_cap": 521908322304,
+          "market_cap": 520960704512,
           "beta": 0.3,
           "risk_level": {
             "level": "中",
@@ -208601,7 +208601,7 @@
           "operating_margin": 3.02,
           "revenue_growth": 1.3,
           "current_ratio": 1.72,
-          "market_cap": 63084318720,
+          "market_cap": 62808186880,
           "beta": 0.09,
           "risk_level": {
             "level": "低",
@@ -210327,7 +210327,7 @@
           "operating_margin": 6.09,
           "revenue_growth": 4.3,
           "current_ratio": 2.96,
-          "market_cap": 406353608704,
+          "market_cap": 398867857408,
           "beta": -0.1,
           "risk_level": {
             "level": "中",
@@ -213794,7 +213794,7 @@
           "operating_margin": 8.12,
           "revenue_growth": 9.3,
           "current_ratio": 1.48,
-          "market_cap": 15009656832,
+          "market_cap": 14795526144,
           "beta": 0.68,
           "risk_level": {
             "level": "中",
@@ -216915,7 +216915,7 @@
           "operating_margin": 7.46,
           "revenue_growth": 8.6,
           "current_ratio": 1.19,
-          "market_cap": 39491804856320,
+          "market_cap": 39481197461504,
           "beta": 0.34,
           "risk_level": {
             "level": "中",
@@ -218159,7 +218159,7 @@
           "operating_margin": 2.18,
           "revenue_growth": 5.3,
           "current_ratio": 1.86,
-          "market_cap": 94546419712,
+          "market_cap": 94545698816,
           "beta": 0.2,
           "risk_level": {
             "level": "低",
@@ -219615,7 +219615,7 @@
           "operating_margin": 20.39,
           "revenue_growth": -15.7,
           "current_ratio": 2.64,
-          "market_cap": 218308722688,
+          "market_cap": 218308100096,
           "beta": 0.25,
           "risk_level": {
             "level": "中",
@@ -220929,7 +220929,7 @@
           "operating_margin": 4.68,
           "revenue_growth": 8.4,
           "current_ratio": 1.53,
-          "market_cap": 140448759808,
+          "market_cap": 140182863872,
           "beta": 0.1,
           "risk_level": {
             "level": "中",
@@ -221067,7 +221067,7 @@
           "operating_margin": 12.94,
           "revenue_growth": 6.0,
           "current_ratio": 2.47,
-          "market_cap": 3018555654144,
+          "market_cap": 3005941809152,
           "beta": 0.03,
           "risk_level": {
             "level": "中",
@@ -221484,7 +221484,7 @@
           "operating_margin": 7.4,
           "revenue_growth": 3.0,
           "current_ratio": 2.7,
-          "market_cap": 652043616256,
+          "market_cap": 652042829824,
           "beta": 0.04,
           "risk_level": {
             "level": "低",
@@ -224452,7 +224452,7 @@
           "operating_margin": 66.6,
           "revenue_growth": 14.9,
           "current_ratio": 6.42,
-          "market_cap": 2847255822336,
+          "market_cap": 2841234112512,
           "beta": 0.46,
           "risk_level": {
             "level": "中",
@@ -224725,7 +224725,7 @@
           "operating_margin": 4.83,
           "revenue_growth": 13.8,
           "current_ratio": 1.26,
-          "market_cap": 498191335424,
+          "market_cap": 497321050112,
           "beta": -0.01,
           "risk_level": {
             "level": "中",
@@ -225281,7 +225281,7 @@
           "operating_margin": 10.0,
           "revenue_growth": null,
           "current_ratio": 1.27,
-          "market_cap": 10141598482432,
+          "market_cap": 10142301028352,
           "beta": 0.42,
           "risk_level": {
             "level": "中",
@@ -225694,7 +225694,7 @@
           "operating_margin": 10.86,
           "revenue_growth": 7.5,
           "current_ratio": 0.82,
-          "market_cap": 401754587136,
+          "market_cap": 401194516480,
           "beta": -0.08,
           "risk_level": {
             "level": "中",
@@ -228174,7 +228174,7 @@
           "operating_margin": 12.95,
           "revenue_growth": 3.8,
           "current_ratio": 0.54,
-          "market_cap": 599846027264,
+          "market_cap": 597550563328,
           "beta": 0.2,
           "risk_level": {
             "level": "中",
@@ -229003,7 +229003,7 @@
           "operating_margin": 17.51,
           "revenue_growth": 7.2,
           "current_ratio": 3.41,
-          "market_cap": 2354995527680,
+          "market_cap": 2343706820608,
           "beta": 0.43,
           "risk_level": {
             "level": "中",
@@ -239243,7 +239243,7 @@
       "operating_margin": 7.21,
       "revenue_growth": 5.7,
       "current_ratio": 2.87,
-      "market_cap": 1082498547712,
+      "market_cap": 1082704199680,
       "beta": 0.13,
       "risk_level": {
         "level": "中",
@@ -240661,7 +240661,7 @@
       "operating_margin": 4.52,
       "revenue_growth": 20.6,
       "current_ratio": 2.91,
-      "market_cap": 43413716992,
+      "market_cap": 43161518080,
       "beta": 0.43,
       "risk_level": {
         "level": "中",
@@ -241237,7 +241237,7 @@
       "operating_margin": 0.48,
       "revenue_growth": 2.1,
       "current_ratio": 1.06,
-      "market_cap": 68723662848,
+      "market_cap": 68152180736,
       "beta": 0.31,
       "risk_level": {
         "level": "中",
@@ -242272,7 +242272,7 @@
       "operating_margin": 5.48,
       "revenue_growth": 21.1,
       "current_ratio": 2.02,
-      "market_cap": 148575387648,
+      "market_cap": 148574076928,
       "beta": 0.59,
       "risk_level": {
         "level": "中",
@@ -246374,7 +246374,7 @@
       "operating_margin": 2.36,
       "revenue_growth": 18.6,
       "current_ratio": 1.92,
-      "market_cap": 318573936640,
+      "market_cap": 317419192320,
       "beta": 0.52,
       "risk_level": {
         "level": "中",
@@ -249545,6 +249545,71 @@
       }
     },
     {
+      "ticker": "3443.T",
+      "name": "KAWADA TECHNOLOGIES INC",
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "price": 1471.0,
+      "pbr": 0.74,
+      "roe": 11.14,
+      "dividend_yield": 3.67,
+      "equity_ratio": 83.8,
+      "operating_margin": 9.3,
+      "revenue_growth": 3.2,
+      "current_ratio": 1.84,
+      "market_cap": 73998131200,
+      "beta": 0.33,
+      "risk_level": {
+        "level": "中",
+        "color": "yellow",
+        "reasons": [
+          "【業種特性】建設業の特性として、資材価格や工期の影響を受けやすい業種です"
+        ]
+      },
+      "score": 53.7,
+      "score_breakdown": [
+        {
+          "label": "割安度（PBR）",
+          "score": 30.6,
+          "max": 34
+        },
+        {
+          "label": "稼ぐ力（ROE）",
+          "score": 7.4,
+          "max": 33
+        },
+        {
+          "label": "配当利回り",
+          "score": 15.7,
+          "max": 33
+        }
+      ],
+      "sector_display": "建設業",
+      "nisa_fit": {
+        "level": "要検討",
+        "stars": 2,
+        "reasons": [
+          "配当が安定的",
+          "財務が健全（自己資本比率83.8%）",
+          "極端な割高ではない",
+          "収益性が安定",
+          "企業評価スコアは他の該当銘柄と比較して相対的に低い水準です"
+        ]
+      },
+      "detailed_comment": "自己資本比率83.8%と財務基盤が非常に安定しています。ROE11.14%と収益力は合格水準です。配当利回り3.67%と安定した配当が続いています。",
+      "sector_rank": {
+        "percentile_margin": 67.6,
+        "percentile_roe": 45.6,
+        "sector_count": 68,
+        "label_margin": "業種内で平均的",
+        "label_roe": "業種内で平均的",
+        "rank_margin": 23,
+        "rank_margin_total": 68,
+        "rank_roe": 38,
+        "rank_roe_total": 68
+      }
+    },
+    {
       "ticker": "3946.T",
       "name": "TOMOKU CO LTD",
       "sector": "Consumer Cyclical",
@@ -249803,71 +249868,6 @@
         "rank_margin_total": 363,
         "rank_roe": 238,
         "rank_roe_total": 361
-      }
-    },
-    {
-      "ticker": "3443.T",
-      "name": "KAWADA TECHNOLOGIES INC",
-      "sector": "Industrials",
-      "industry": "Engineering & Construction",
-      "price": 1471.0,
-      "pbr": 0.75,
-      "roe": 11.14,
-      "dividend_yield": 3.67,
-      "equity_ratio": 83.8,
-      "operating_margin": 9.3,
-      "revenue_growth": 3.2,
-      "current_ratio": 1.84,
-      "market_cap": 73998131200,
-      "beta": 0.33,
-      "risk_level": {
-        "level": "中",
-        "color": "yellow",
-        "reasons": [
-          "【業種特性】建設業の特性として、資材価格や工期の影響を受けやすい業種です"
-        ]
-      },
-      "score": 53.5,
-      "score_breakdown": [
-        {
-          "label": "割安度（PBR）",
-          "score": 30.4,
-          "max": 34
-        },
-        {
-          "label": "稼ぐ力（ROE）",
-          "score": 7.4,
-          "max": 33
-        },
-        {
-          "label": "配当利回り",
-          "score": 15.7,
-          "max": 33
-        }
-      ],
-      "sector_display": "建設業",
-      "nisa_fit": {
-        "level": "要検討",
-        "stars": 2,
-        "reasons": [
-          "配当が安定的",
-          "財務が健全（自己資本比率83.8%）",
-          "極端な割高ではない",
-          "収益性が安定",
-          "企業評価スコアは他の該当銘柄と比較して相対的に低い水準です"
-        ]
-      },
-      "detailed_comment": "自己資本比率83.8%と財務基盤が非常に安定しています。ROE11.14%と収益力は合格水準です。配当利回り3.67%と安定した配当が続いています。",
-      "sector_rank": {
-        "percentile_margin": 67.6,
-        "percentile_roe": 45.6,
-        "sector_count": 68,
-        "label_margin": "業種内で平均的",
-        "label_roe": "業種内で平均的",
-        "rank_margin": 23,
-        "rank_margin_total": 68,
-        "rank_roe": 38,
-        "rank_roe_total": 68
       }
     },
     {
@@ -252030,7 +252030,7 @@
       "operating_margin": 4.8,
       "revenue_growth": -9.4,
       "current_ratio": 2.76,
-      "market_cap": 50906271744,
+      "market_cap": 50909872128,
       "beta": 0.42,
       "risk_level": {
         "level": "中",
@@ -254817,7 +254817,7 @@
       "operating_margin": 20.22,
       "revenue_growth": 55.1,
       "current_ratio": 2.9,
-      "market_cap": 38012686336,
+      "market_cap": 37734100992,
       "beta": 1.43,
       "risk_level": {
         "level": "高",
@@ -257034,7 +257034,7 @@
       "operating_margin": 10.16,
       "revenue_growth": 3.6,
       "current_ratio": 2.49,
-      "market_cap": 208055189504,
+      "market_cap": 207769370624,
       "beta": 0.07,
       "risk_level": {
         "level": "中",
@@ -259238,7 +259238,7 @@
       "operating_margin": 19.81,
       "revenue_growth": 16.0,
       "current_ratio": 2.05,
-      "market_cap": 68181921792,
+      "market_cap": 68197761024,
       "beta": 0.36,
       "risk_level": {
         "level": "高",
@@ -261055,7 +261055,7 @@
       "operating_margin": 9.1,
       "revenue_growth": 20.3,
       "current_ratio": 2.1,
-      "market_cap": 751653748736,
+      "market_cap": 745637019648,
       "beta": 0.47,
       "risk_level": {
         "level": "中",
@@ -261898,7 +261898,7 @@
       "operating_margin": 4.71,
       "revenue_growth": 12.0,
       "current_ratio": 1.8,
-      "market_cap": 120124809216,
+      "market_cap": 118278619136,
       "beta": 0.21,
       "risk_level": {
         "level": "中",
@@ -264491,7 +264491,7 @@
       "operating_margin": 3.07,
       "revenue_growth": 8.2,
       "current_ratio": 1.4,
-      "market_cap": 60272705536,
+      "market_cap": 60076482560,
       "beta": 0.52,
       "risk_level": {
         "level": "低",
@@ -265204,7 +265204,7 @@
       "operating_margin": 5.73,
       "revenue_growth": 24.5,
       "current_ratio": 1.39,
-      "market_cap": 2279218085888,
+      "market_cap": 2268949643264,
       "beta": 0.67,
       "risk_level": {
         "level": "中",
@@ -270573,7 +270573,7 @@
       "operating_margin": 12.7,
       "revenue_growth": 21.6,
       "current_ratio": 2.04,
-      "market_cap": 392331001856,
+      "market_cap": 389730107392,
       "beta": 0.27,
       "risk_level": {
         "level": "中",
@@ -270767,7 +270767,7 @@
       "operating_margin": 4.2,
       "revenue_growth": -9.4,
       "current_ratio": 2.22,
-      "market_cap": 32996790272,
+      "market_cap": 32916770816,
       "beta": 0.17,
       "risk_level": {
         "level": "中",
@@ -274129,7 +274129,7 @@
       "operating_margin": 44.07,
       "revenue_growth": 17.5,
       "current_ratio": null,
-      "market_cap": 1671560560640,
+      "market_cap": 1671560036352,
       "beta": 0.23,
       "risk_level": {
         "level": "中",
@@ -274440,6 +274440,72 @@
       }
     },
     {
+      "ticker": "3657.T",
+      "name": "POLE TO WIN HOLDINGS INC",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "price": 332.0,
+      "pbr": 1.39,
+      "roe": -24.29,
+      "dividend_yield": 4.82,
+      "equity_ratio": 52.9,
+      "operating_margin": 2.5,
+      "revenue_growth": -1.2,
+      "current_ratio": 1.23,
+      "market_cap": 11739601920,
+      "beta": null,
+      "risk_level": {
+        "level": "高",
+        "color": "red",
+        "reasons": [
+          "⚠️ 直近の自己資本利益率（ROE）がマイナスです（収益性に懸念）",
+          "【業種特性】技術革新の速さや競争環境の変化が大きい業種です"
+        ]
+      },
+      "score": 41.4,
+      "score_breakdown": [
+        {
+          "label": "割安度（PBR）",
+          "score": 14.8,
+          "max": 34
+        },
+        {
+          "label": "稼ぐ力（ROE）",
+          "score": 0,
+          "max": 33
+        },
+        {
+          "label": "配当利回り",
+          "score": 26.6,
+          "max": 33
+        }
+      ],
+      "sector_display": "Technology",
+      "nisa_fit": {
+        "level": "要検討",
+        "stars": 2,
+        "reasons": [
+          "配当が安定的",
+          "財務が健全（自己資本比率52.9%）",
+          "極端な割高ではない",
+          "⚠️ 直近の自己資本利益率（ROE）がマイナスです",
+          "⚠️ リスク評価が「高」のため、星評価を調整しています"
+        ]
+      },
+      "detailed_comment": "自己資本比率52.9%と財務が安定しています。ROEはマイナス（-24.29%）で、直近は赤字決算となっています。配当利回り4.82%と高水準の配当が特徴です。",
+      "sector_rank": {
+        "percentile_margin": 7.0,
+        "percentile_roe": 1.3,
+        "sector_count": 228,
+        "label_margin": "業種内では控えめ",
+        "label_roe": "業種内では控えめ",
+        "rank_margin": 213,
+        "rank_margin_total": 228,
+        "rank_roe": 223,
+        "rank_roe_total": 225
+      }
+    },
+    {
       "ticker": "5074.T",
       "name": "TESS HOLDINGS CO LTD",
       "sector": "Utilities",
@@ -274697,72 +274763,6 @@
         "rank_margin_total": 123,
         "rank_roe": 88,
         "rank_roe_total": 119
-      }
-    },
-    {
-      "ticker": "3657.T",
-      "name": "POLE TO WIN HOLDINGS INC",
-      "sector": "Technology",
-      "industry": "Information Technology Services",
-      "price": 332.0,
-      "pbr": 1.4,
-      "roe": -24.29,
-      "dividend_yield": 4.82,
-      "equity_ratio": 52.9,
-      "operating_margin": 2.5,
-      "revenue_growth": -1.2,
-      "current_ratio": 1.23,
-      "market_cap": 11739601920,
-      "beta": null,
-      "risk_level": {
-        "level": "高",
-        "color": "red",
-        "reasons": [
-          "⚠️ 直近の自己資本利益率（ROE）がマイナスです（収益性に懸念）",
-          "【業種特性】技術革新の速さや競争環境の変化が大きい業種です"
-        ]
-      },
-      "score": 41.2,
-      "score_breakdown": [
-        {
-          "label": "割安度（PBR）",
-          "score": 14.6,
-          "max": 34
-        },
-        {
-          "label": "稼ぐ力（ROE）",
-          "score": 0,
-          "max": 33
-        },
-        {
-          "label": "配当利回り",
-          "score": 26.6,
-          "max": 33
-        }
-      ],
-      "sector_display": "Technology",
-      "nisa_fit": {
-        "level": "要検討",
-        "stars": 2,
-        "reasons": [
-          "配当が安定的",
-          "財務が健全（自己資本比率52.9%）",
-          "極端な割高ではない",
-          "⚠️ 直近の自己資本利益率（ROE）がマイナスです",
-          "⚠️ リスク評価が「高」のため、星評価を調整しています"
-        ]
-      },
-      "detailed_comment": "自己資本比率52.9%と財務が安定しています。ROEはマイナス（-24.29%）で、直近は赤字決算となっています。配当利回り4.82%と高水準の配当が特徴です。",
-      "sector_rank": {
-        "percentile_margin": 7.0,
-        "percentile_roe": 1.3,
-        "sector_count": 228,
-        "label_margin": "業種内では控えめ",
-        "label_roe": "業種内では控えめ",
-        "rank_margin": 213,
-        "rank_margin_total": 228,
-        "rank_roe": 223,
-        "rank_roe_total": 225
       }
     },
     {
@@ -276851,7 +276851,7 @@
       "operating_margin": 7.46,
       "revenue_growth": 8.6,
       "current_ratio": 1.19,
-      "market_cap": 39491804856320,
+      "market_cap": 39481197461504,
       "beta": 0.34,
       "risk_level": {
         "level": "中",
@@ -277757,7 +277757,7 @@
       "operating_margin": 6.66,
       "revenue_growth": -6.7,
       "current_ratio": 2.56,
-      "market_cap": 82579054592,
+      "market_cap": 82578890752,
       "beta": 0.14,
       "risk_level": {
         "level": "中",
@@ -278466,7 +278466,7 @@
       "operating_margin": 31.24,
       "revenue_growth": 22.9,
       "current_ratio": null,
-      "market_cap": 4461393084416,
+      "market_cap": 4440718835712,
       "beta": 0.35,
       "risk_level": {
         "level": "中",
@@ -280401,7 +280401,7 @@
       "operating_margin": 8.58,
       "revenue_growth": 35.2,
       "current_ratio": 2.67,
-      "market_cap": 68340617216,
+      "market_cap": 66587799552,
       "beta": 0.91,
       "risk_level": {
         "level": "中",
@@ -280855,7 +280855,7 @@
       "operating_margin": 4.68,
       "revenue_growth": 8.4,
       "current_ratio": 1.53,
-      "market_cap": 140448759808,
+      "market_cap": 140182863872,
       "beta": 0.1,
       "risk_level": {
         "level": "中",
@@ -282908,7 +282908,7 @@
       "operating_margin": 9.74,
       "revenue_growth": -5.5,
       "current_ratio": 1.01,
-      "market_cap": 424263450624,
+      "market_cap": 424382758912,
       "beta": -0.04,
       "risk_level": {
         "level": "中",
@@ -284131,7 +284131,7 @@
       "operating_margin": 1.89,
       "revenue_growth": 10.2,
       "current_ratio": 1.13,
-      "market_cap": 122213277696,
+      "market_cap": 122213195776,
       "beta": 0.59,
       "risk_level": {
         "level": "中",
@@ -286118,7 +286118,7 @@
       "operating_margin": 6.73,
       "revenue_growth": 8.9,
       "current_ratio": 1.31,
-      "market_cap": 148605304832,
+      "market_cap": 148174258176,
       "beta": 0.6,
       "risk_level": {
         "level": "中",
@@ -288701,7 +288701,7 @@
       "operating_margin": 5.03,
       "revenue_growth": -0.3,
       "current_ratio": 0.85,
-      "market_cap": 303184773120,
+      "market_cap": 303183986688,
       "beta": -0.02,
       "risk_level": {
         "level": "低",
@@ -289408,7 +289408,7 @@
       "operating_margin": 4.62,
       "revenue_growth": -0.3,
       "current_ratio": 2.0,
-      "market_cap": 975340175360,
+      "market_cap": 975335784448,
       "beta": 0.29,
       "risk_level": {
         "level": "中",
@@ -289795,7 +289795,7 @@
       "operating_margin": 12.95,
       "revenue_growth": 3.8,
       "current_ratio": 0.54,
-      "market_cap": 599846027264,
+      "market_cap": 597550563328,
       "beta": 0.2,
       "risk_level": {
         "level": "中",
@@ -292699,7 +292699,7 @@
       "operating_margin": 10.86,
       "revenue_growth": 7.5,
       "current_ratio": 0.82,
-      "market_cap": 401754587136,
+      "market_cap": 401194516480,
       "beta": -0.08,
       "risk_level": {
         "level": "中",
@@ -293348,7 +293348,7 @@
       "operating_margin": 9.72,
       "revenue_growth": 15.1,
       "current_ratio": 3.88,
-      "market_cap": 123535613952,
+      "market_cap": 123261083648,
       "beta": 0.05,
       "risk_level": {
         "level": "中",
@@ -293992,7 +293992,7 @@
       "operating_margin": 8.04,
       "revenue_growth": 8.8,
       "current_ratio": 3.14,
-      "market_cap": 180712816640,
+      "market_cap": 178238275584,
       "beta": 0.48,
       "risk_level": {
         "level": "中",
@@ -294767,7 +294767,7 @@
       "operating_margin": 3.46,
       "revenue_growth": 14.9,
       "current_ratio": 1.56,
-      "market_cap": 12818644467712,
+      "market_cap": 12778222911488,
       "beta": 0.47,
       "risk_level": {
         "level": "中",
@@ -295347,7 +295347,7 @@
       "operating_margin": 2.18,
       "revenue_growth": 5.3,
       "current_ratio": 1.86,
-      "market_cap": 94546419712,
+      "market_cap": 94545698816,
       "beta": 0.2,
       "risk_level": {
         "level": "低",
@@ -296179,7 +296179,7 @@
       "operating_margin": 15.8,
       "revenue_growth": 19.0,
       "current_ratio": 5.28,
-      "market_cap": 304949788672,
+      "market_cap": 296814641152,
       "beta": 0.53,
       "risk_level": {
         "level": "中",
@@ -296436,7 +296436,7 @@
       "operating_margin": 8.12,
       "revenue_growth": 9.3,
       "current_ratio": 1.48,
-      "market_cap": 15009656832,
+      "market_cap": 14795526144,
       "beta": 0.68,
       "risk_level": {
         "level": "中",
@@ -297011,7 +297011,7 @@
       "operating_margin": 1.35,
       "revenue_growth": 2.9,
       "current_ratio": 1.08,
-      "market_cap": 663631626240,
+      "market_cap": 661758148608,
       "beta": -0.02,
       "risk_level": {
         "level": "中",
@@ -297204,7 +297204,7 @@
       "operating_margin": 46.22,
       "revenue_growth": 21.0,
       "current_ratio": null,
-      "market_cap": 34390497296384,
+      "market_cap": 34390484713472,
       "beta": 0.38,
       "risk_level": {
         "level": "中",
@@ -299319,7 +299319,7 @@
       "operating_margin": 7.42,
       "revenue_growth": 4.4,
       "current_ratio": 2.21,
-      "market_cap": 521908322304,
+      "market_cap": 520960704512,
       "beta": 0.3,
       "risk_level": {
         "level": "中",
@@ -299960,7 +299960,7 @@
       "operating_margin": 39.05,
       "revenue_growth": 14.6,
       "current_ratio": 7.93,
-      "market_cap": 19253415936,
+      "market_cap": 19117416448,
       "beta": 0.65,
       "risk_level": {
         "level": "中",
@@ -303104,7 +303104,7 @@
       "operating_margin": 15.87,
       "revenue_growth": 11.7,
       "current_ratio": 3.04,
-      "market_cap": 792010489856,
+      "market_cap": 779463426048,
       "beta": 0.44,
       "risk_level": {
         "level": "中",
@@ -306835,7 +306835,7 @@
       "operating_margin": 20.39,
       "revenue_growth": -15.7,
       "current_ratio": 2.64,
-      "market_cap": 218308722688,
+      "market_cap": 218308100096,
       "beta": 0.25,
       "risk_level": {
         "level": "中",
@@ -308567,7 +308567,7 @@
       "operating_margin": 6.09,
       "revenue_growth": 4.3,
       "current_ratio": 2.96,
-      "market_cap": 406353608704,
+      "market_cap": 398867857408,
       "beta": -0.1,
       "risk_level": {
         "level": "中",
@@ -310222,7 +310222,7 @@
       "operating_margin": 17.51,
       "revenue_growth": 7.2,
       "current_ratio": 3.41,
-      "market_cap": 2354995527680,
+      "market_cap": 2343706820608,
       "beta": 0.43,
       "risk_level": {
         "level": "中",
@@ -312008,7 +312008,7 @@
       "operating_margin": 7.4,
       "revenue_growth": 3.0,
       "current_ratio": 2.7,
-      "market_cap": 652043616256,
+      "market_cap": 652042829824,
       "beta": 0.04,
       "risk_level": {
         "level": "低",

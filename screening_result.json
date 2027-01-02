@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 02:05",
+  "updated": "2027-01-02 02:07",
   "total_stocks_scanned": 1561,
   "strategies": {
     "dividend": {
@@ -14899,7 +14899,7 @@
           "sector": "Basic Materials",
           "industry": "Agricultural Inputs",
           "price": 593.0,
-          "pbr": 0.48,
+          "pbr": 0.49,
           "roe": 2.35,
           "dividend_yield": 4.05,
           "equity_ratio": 82.4,
@@ -14945,7 +14945,7 @@
               "収益性はまだ十分に高いとは言えません"
             ]
           },
-          "detailed_comment": "自己資本比率82.4%と財務基盤が非常に安定しています。配当利回り4.05%と高水準の配当が特徴です。PBR0.48倍と資産価値より株価が割安な水準です。",
+          "detailed_comment": "自己資本比率82.4%と財務基盤が非常に安定しています。配当利回り4.05%と高水準の配当が特徴です。PBR0.49倍と資産価値より株価が割安な水準です。",
           "sector_rank": {
             "percentile_margin": 9.4,
             "percentile_roe": 5.8,
@@ -245543,7 +245543,7 @@
       "sector": "Basic Materials",
       "industry": "Agricultural Inputs",
       "price": 593.0,
-      "pbr": 0.48,
+      "pbr": 0.49,
       "roe": 2.35,
       "dividend_yield": 4.05,
       "equity_ratio": 82.4,
@@ -245589,7 +245589,7 @@
           "収益性はまだ十分に高いとは言えません"
         ]
       },
-      "detailed_comment": "自己資本比率82.4%と財務基盤が非常に安定しています。配当利回り4.05%と高水準の配当が特徴です。PBR0.48倍と資産価値より株価が割安な水準です。",
+      "detailed_comment": "自己資本比率82.4%と財務基盤が非常に安定しています。配当利回り4.05%と高水準の配当が特徴です。PBR0.49倍と資産価値より株価が割安な水準です。",
       "sector_rank": {
         "percentile_margin": 9.4,
         "percentile_roe": 5.8,
